@@ -1,0 +1,6 @@
+{
+  "name": "Neon Flow: Bird & Beats",
+  "description": "A dark neon React web app combining a Flappy Bird style game in the center with an AI-generated music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
